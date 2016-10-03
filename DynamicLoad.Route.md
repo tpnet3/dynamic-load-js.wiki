@@ -6,7 +6,7 @@ DynamicLoad.Route.run("route.json");
 ```
 
 route.json
-```json
+```javascript
 {
   "/": {
     "html": "root.html",
