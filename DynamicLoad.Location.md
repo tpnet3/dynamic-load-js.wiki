@@ -1,4 +1,4 @@
-#Examples
+#Example
 ##uri
 ```javascript
 // given URL http://example.com/#!/some/path?foo=bar&baz=xoxo#what
