@@ -8,7 +8,7 @@ DynamicLoad.Route.run("route.json");
 route.json
 ```javascript
 {
-  "/": {
+  "/": { // comment
     "html": "root.html",
     "js": {
       "root.js": {
