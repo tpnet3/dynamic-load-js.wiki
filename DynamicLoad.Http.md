@@ -3,7 +3,7 @@
 ```javascript
 var DynamicLoad.Http.get("sume/path")
     .addCallback(function(status, response) {
-        // Some
+        // Get response as string
     })
     .asString();
 ```
@@ -11,7 +11,7 @@ or
 ```javascript
 var DynamicLoad.Http.get("sume/path")
     .addCallback(function(status, response) {
-        // Some
+        // Get response as json
     })
     .asJson();
 ```
