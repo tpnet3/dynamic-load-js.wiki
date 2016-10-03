@@ -16,5 +16,5 @@ loaded.destroy();
 ```
 or
 ```javascript
-DynamicLoad.LoadCss.destroy();
+DynamicLoad.LoadJs.destroy();
 ```
