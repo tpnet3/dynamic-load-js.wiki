@@ -10,13 +10,13 @@ route.json
 {
   "/{paramKey}": {                  // url rule. {*}: All, {something}: Parameter
     "html": "root.html",            // Load html in body
-    "css": ["main.css"],            // Load css
-    "js": {                         // Load javascript
-      "root.js": {                  // Load root.js
-        "create": "Root.create",    // Call on create
-        "destroy": "Root.destroy",  // Call on destroy
-        "data": {                   // Custom data
-          "dataKey": "dataValue"    // Custom key and value
+    "css": ["main.css"],            // Optionally: Load css
+    "js": {                         // Optionally: Load javascript
+      "root.js": {                  // Optionally: Load root.js
+        "create": "Root.create",    // Optionally: Call on create
+        "destroy": "Root.destroy",  // Optionally: Call on destroy
+        "data": {                   // Optionally: Custom data
+          "dataKey": "dataValue"    // Optionally: Custom key and value
         }
       }
     }
