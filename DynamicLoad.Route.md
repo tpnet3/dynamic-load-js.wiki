@@ -8,15 +8,15 @@ DynamicLoad.Route.run("route.json");
 route.json
 ```javascript
 {
-  "/{paramKey}": {                  // url rule. {*}: All, {something}: Parameter
-    "html": "root.html",            // Load html in body
-    "css": ["main.css"],            // Optionally: Load css
-    "js": {                         // Optionally: Load javascript
-      "root.js": {                  // Optionally: Load root.js
-        "create": "Root.create",    // Optionally: Call on create
-        "destroy": "Root.destroy",  // Optionally: Call on destroy
-        "data": {                   // Optionally: Custom data
-          "dataKey": "dataValue"    // Optionally: Custom key and value
+  "/{paramKey}": {                  // Require: url rule. {*}: All, {something}: Parameter
+    "html": "root.html",            // Require: Load html in body
+    "css": ["main.css"],            // Optional: Load css
+    "js": {                         // Optional: Load javascript
+      "root.js": {                  // Optional: Load root.js
+        "create": "Root.create",    // Optional: Call on create
+        "destroy": "Root.destroy",  // Optional: Call on destroy
+        "data": {                   // Optional: Custom data
+          "dataKey": "dataValue"    // Optional: Custom key and value
         }
       }
     }
