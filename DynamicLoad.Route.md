@@ -1,5 +1,6 @@
 #Example
 ##Run route
+Call DynamicLoad.Route.run
 ```javascript
 DynamicLoad.Route.run("route.json");
 ```
