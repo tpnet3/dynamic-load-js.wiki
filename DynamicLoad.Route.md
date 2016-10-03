@@ -23,6 +23,11 @@ route.json
   }
 }
 ```
+```javascript
+{
+  "/": "another.json"  // Load another.json as route.json
+}
+```
 root.js
 ```javascript
 var Root = {
