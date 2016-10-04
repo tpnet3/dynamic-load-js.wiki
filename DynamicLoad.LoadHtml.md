@@ -7,7 +7,7 @@ var loaded = DynamicLoad.LoadHtml
     .addCallback(function() {
         // Some
     })
-    .put(document.getElementById("some"));
+    .put(document.getElementById("some")); // innerHTML
 ```
 
 ##Append
@@ -17,7 +17,7 @@ var loaded = DynamicLoad.LoadHtml
     .addCallback(function() {
         // Some
     })
-    .append(document.getElementById("some"));
+    .append(document.getElementById("some")); // appendChild
 ```
 
 ##Destroy
