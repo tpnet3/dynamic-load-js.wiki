@@ -1,6 +1,6 @@
 #Example
 
-##Load
+##Put
 ```javascript
 var loaded = DynamicLoad.LoadHtml
     .getInstance("some/path/text.html")
@@ -8,6 +8,16 @@ var loaded = DynamicLoad.LoadHtml
         // Some
     })
     .put(document.getElementById("some"));
+```
+
+##Append
+```javascript
+var loaded = DynamicLoad.LoadHtml
+    .getInstance("some/path/text.html")
+    .addCallback(function() {
+        // Some
+    })
+    .append(document.getElementById("some"));
 ```
 
 ##Destroy
