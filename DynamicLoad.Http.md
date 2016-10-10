@@ -37,14 +37,14 @@ httpPost.setData({
 });
 ```
 
-## asString(callback: (status?: number, response?: any) => void): void
+## asString(callback?: (status?: number, response?: any) => void): void
 ```javascript
 httpGet.asString(function(status, response) {
     // Get response as string
 });
 ```
 
-## asJson(callback: (status?: number, response?: any) => void): void
+## asJson(callback?: (status?: number, response?: any) => void): void
 ```javascript
 httpGet.asJson(function(status, response) {
     // Get response as json
