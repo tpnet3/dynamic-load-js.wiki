@@ -23,7 +23,7 @@ var httpPost = DynamicLoad.Http.post("sume/path", {});
 var httpDelete = DynamicLoad.Http.delete("sume/path", {});
 ```
 
-## addCallback(func: (status?: number, response?: any) => void): Http
+## addCallback(callback: (status?: number, response?: any) => void): Http
 ```javascript
 httpGet.addCallback(function(status, response) {
     // Get response
@@ -37,14 +37,14 @@ httpPost.setData({
 });
 ```
 
-## asString(func: (status?: number, response?: any) => void): void
+## asString(callback: (status?: number, response?: any) => void): void
 ```javascript
 httpGet.asString(function(status, response) {
     // Get response as string
 });
 ```
 
-## asJson(func: (status?: number, response?: any) => void): void
+## asJson(callback: (status?: number, response?: any) => void): void
 ```javascript
 httpGet.asJson(function(status, response) {
     // Get response as json
