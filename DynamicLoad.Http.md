@@ -1,3 +1,8 @@
+## constructor(method: string, url: string, data?: any)
+```javascript
+new DynamicLoad.Http("METHOD", "sume/path", {});
+```
+
 ## static get(url: string): Http
 ```javascript
 var httpGet = DynamicLoad.Http.get("sume/path");
@@ -23,4 +28,21 @@ var httpDelete = DynamicLoad.Http.delete("sume/path", {});
 httpGet.addCallback(function(status, response) {
     // Get response as json
 });
+```
+
+## setData(data: any): Http
+```javascript
+httpPost.setData({
+    foo: "bar"
+});
+```
+
+## asString(): void
+```javascript
+httpGet.asString();
+```
+
+## asJson(): void
+```javascript
+httpGet.asJson();
 ```
