@@ -37,12 +37,16 @@ httpPost.setData({
 });
 ```
 
-## asString(): void
+## asString(func: (status?: number, response?: any) => void): void
 ```javascript
-httpGet.asString(); // Send XMLHttpRequest.
+httpGet.asString(function(status, response) {
+    // Get response as json
+}); // Send XMLHttpRequest.
 ```
 
-## asJson(): void
+## asJson(func: (status?: number, response?: any) => void): void
 ```javascript
-httpGet.asJson(); // Send XMLHttpRequest.
+httpGet.asJson(function(status, response) {
+    // Get response as json
+}); // Send XMLHttpRequest.
 ```
