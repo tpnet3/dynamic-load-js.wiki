@@ -39,10 +39,10 @@ httpPost.setData({
 
 ## asString(): void
 ```javascript
-httpGet.asString();
+httpGet.asString(); // Send XMLHttpRequest.
 ```
 
 ## asJson(): void
 ```javascript
-httpGet.asJson();
+httpGet.asJson(); // Send XMLHttpRequest.
 ```
