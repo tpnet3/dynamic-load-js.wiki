@@ -8,7 +8,12 @@ var element = new DynamicLoad.Element(document.getElementById("foo"));
 element.bind({ bar: "first" });
 ```
 
-###repeat(data: [{[index: string]: any}]): Element
+###refresh(): Element
 ```javascript
-element.repeat([{ bar: "first" }, { bar: "second" }]);
+element.refresh();
+```
+
+###repeat(data: [{[index: string]: any}], refresh?: boolean): Element
+```javascript
+element.repeat([{ bar: "first" }, { bar: "second" }], true);
 ```
