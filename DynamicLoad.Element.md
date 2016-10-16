@@ -3,6 +3,11 @@
 var element = new DynamicLoad.Element(document.getElementById("foo"));
 ```
 
+###getNodes(): [{nodes: Node[]}]
+```javascript
+element.getNodes();
+```
+
 ###bind(data: {[index: string]: any}): Element
 ```javascript
 element.bind({ bar: "first" });
