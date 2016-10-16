@@ -3,9 +3,9 @@
 var listener = new DynamicLoad.Listener(document.getElementById("foo"));
 ```
 
-### inViewport(el: HTMLElement, callback: () => void): Listener
+### inViewport(el: HTMLElement, callback: (visible: boolean) => void): Listener
 ```javascript
-listener.inViewport(document.getElementById("bar"), function() {
+listener.inViewport(document.getElementById("bar"), function(visible) {
     // do
 })
 ```
