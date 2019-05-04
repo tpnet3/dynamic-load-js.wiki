@@ -1,6 +1,6 @@
-#Example
+# Example
 
-##Load
+## Load
 ```javascript
 var loaded = DynamicLoad.LoadCss
     .getInstance("some/path/style.css")
@@ -10,7 +10,7 @@ var loaded = DynamicLoad.LoadCss
     .load();
 ```
 
-##Destroy
+## Destroy
 ```javascript
 loaded.destroy();
 ```
