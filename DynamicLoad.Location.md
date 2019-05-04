@@ -1,15 +1,15 @@
-#Example
-##uri
+# Example
+## uri
 ```javascript
 // given URL http://example.com/#!/some/path?foo=bar&baz=xoxo#what
 var absUrl = DynamocLoad.Location.uri(); // "/some/path?foo=bar&baz=xoxo#what"
 ```
-##path
+## path
 ```javascript
 // given URL http://example.com/#!/some/path?foo=bar&baz=xoxo#what
 var absUrl = DynamocLoad.Location.path(); // "/some/path"
 ```
-##query
+## query
 ```javascript
 // given URL http://example.com/#!/some/path?foo=bar&baz=xoxo#what
 var absUrl = DynamocLoad.Location.query(); // "?foo=bar&baz=xoxo"
@@ -18,7 +18,7 @@ var absUrl = DynamocLoad.Location.query(); // "?foo=bar&baz=xoxo"
 // given URL http://example.com/#!/some/path?foo=bar&baz=xoxo#what
 var absUrl = DynamocLoad.Location.query("foo"); // "bar"
 ```
-##hash
+## hash
 ```javascript
 // given URL http://example.com/#!/some/path?foo=bar&baz=xoxo#what
 var absUrl = DynamocLoad.Location.hash(); // "what"
