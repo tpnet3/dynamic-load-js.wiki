@@ -1,6 +1,6 @@
-#Example
+# Example
 
-##Load
+## Load
 ```javascript
 var loaded = DynamicLoad.LoadJs
     .getInstance("some/path/script.js")
@@ -10,7 +10,7 @@ var loaded = DynamicLoad.LoadJs
     .load();
 ```
 
-##Destroy
+## Destroy
 ```javascript
 loaded.destroy();
 ```
