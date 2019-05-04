@@ -1,6 +1,6 @@
-#Example
+# Example
 
-##Put
+## Put
 ```javascript
 var loaded = DynamicLoad.LoadHtml
     .getInstance("some/path/text.html")
@@ -10,7 +10,7 @@ var loaded = DynamicLoad.LoadHtml
     .put(document.getElementById("some"), {"bindKey": "bindData"}); // innerHTML
 ```
 
-##Append
+## Append
 ```javascript
 var loaded = DynamicLoad.LoadHtml
     .getInstance("some/path/text.html")
@@ -20,7 +20,7 @@ var loaded = DynamicLoad.LoadHtml
     .append(document.getElementById("some"), {"bindKey": "bindData"}); // appendChild
 ```
 
-##Destroy
+## Destroy
 ```javascript
 loaded.destroy();
 ```
